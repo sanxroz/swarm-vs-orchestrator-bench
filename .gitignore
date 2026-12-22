@@ -1,0 +1,9 @@
+.env
+*.env
+.venv/
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+cred*.json
+auth.json
