@@ -1,0 +1,152 @@
+[
+ {
+  "instance_id": "conan-io__conan-19604"
+ },
+ {
+  "instance_id": "sqlfluff__sqlfluff-7615"
+ },
+ {
+  "instance_id": "python-scim__scim2-models-139_interface"
+ },
+ {
+  "instance_id": "hkuds__openharness-217"
+ },
+ {
+  "instance_id": "tox-dev__tox-3931"
+ },
+ {
+  "instance_id": "huggingface__trl-5135"
+ },
+ {
+  "instance_id": "jmcgeheeiv__pyfakefs-1286"
+ },
+ {
+  "instance_id": "pypa__twine-1309"
+ },
+ {
+  "instance_id": "alibaba__opensandbox-426"
+ },
+ {
+  "instance_id": "graphistry__pygraphistry-1107_interface"
+ },
+ {
+  "instance_id": "pyinfra-dev__pyinfra-1665"
+ },
+ {
+  "instance_id": "schemathesis__schemathesis-3933"
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64816"
+ },
+ {
+  "instance_id": "aws-cloudformation__cfn-python-lint-4368"
+ },
+ {
+  "instance_id": "narwhals-dev__narwhals-3480"
+ },
+ {
+  "instance_id": "tox-dev__tox-3810"
+ },
+ {
+  "instance_id": "skypilot-org__skypilot-8908"
+ },
+ {
+  "instance_id": "marimo-team__marimo-8401"
+ },
+ {
+  "instance_id": "conan-io__conan-19750"
+ },
+ {
+  "instance_id": "joshuadavidthomas__django-bird-239"
+ },
+ {
+  "instance_id": "aallan__vera-662_interface"
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64797"
+ },
+ {
+  "instance_id": "cs-si__eodag-2176"
+ },
+ {
+  "instance_id": "pycqa__isort-2491"
+ },
+ {
+  "instance_id": "python-wheel-build__fromager-1106"
+ },
+ {
+  "instance_id": "dagster-io__dagster-33605"
+ },
+ {
+  "instance_id": "huggingface__huggingface_hub-4056"
+ },
+ {
+  "instance_id": "getmoto__moto-9727"
+ },
+ {
+  "instance_id": "docling-project__docling-2983"
+ },
+ {
+  "instance_id": "mempalace__mempalace-1004"
+ },
+ {
+  "instance_id": "pytest-dev__pyfakefs-1286"
+ },
+ {
+  "instance_id": "zauberzeug__nicegui-5858"
+ },
+ {
+  "instance_id": "vprusso__toqito-1538"
+ },
+ {
+  "instance_id": "ucfopen__canvasapi-716"
+ },
+ {
+  "instance_id": "packit__packit-2684"
+ },
+ {
+  "instance_id": "alibaba__opensandbox-816"
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64796"
+ },
+ {
+  "instance_id": "geopython__pygeoapi-2338"
+ },
+ {
+  "instance_id": "tobymao__sqlglot-6991"
+ },
+ {
+  "instance_id": "tox-dev__tox-3904"
+ },
+ {
+  "instance_id": "pyinfra-dev__pyinfra-1630"
+ },
+ {
+  "instance_id": "databricks__dbt-databricks-1428"
+ },
+ {
+  "instance_id": "opsmill__infrahub-8407"
+ },
+ {
+  "instance_id": "litestar-org__advanced-alchemy-673_interface"
+ },
+ {
+  "instance_id": "pallets__click-3239"
+ },
+ {
+  "instance_id": "itsdnns__docsight-437"
+ },
+ {
+  "instance_id": "scikit-learn__scikit-learn-33168"
+ },
+ {
+  "instance_id": "koxudaxi__datamodel-code-generator-3046"
+ },
+ {
+  "instance_id": "azure-samples__azure-search-openai-demo-3025"
+ },
+ {
+  "instance_id": "pypa__build-1027"
+ }
+]

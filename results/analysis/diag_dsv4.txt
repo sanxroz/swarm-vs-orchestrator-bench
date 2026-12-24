@@ -1,0 +1,7 @@
+model                  arm    n tok/job(k) turns/agent stop!=submit workers/job posts/peer
+deepseek-v4.1-flash-12 A    100        422        25.8        21.0%         nan        nan
+deepseek-v4.1-flash-12 A4    99        507        28.2         8.1%         nan        nan
+deepseek-v4.1-flash-12 B    100        403        25.7        35.0%        2.85        nan
+deepseek-v4.1-flash-12 C     98       1579        27.0        18.4%         nan       0.46
+deepseek-v4.1-flash-12 D    100       1708        25.9        16.8%         nan        nan
+non-submit stops: {('B', 'token_cap'): 10, ('A', 'token_cap'): 14, ('A', 'wall_clock'): 7, ('D', 'token_cap'): 52, ('B', 'wall_clock'): 25, ('D', 'wall_clock'): 15, ('C', 'token_cap'): 49, ('A4', 'max_turns'): 2, ('A4', 'wall_clock'): 6, ('C', 'wall_clock'): 23}

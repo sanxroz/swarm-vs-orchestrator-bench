@@ -1,0 +1,12 @@
+model                  arm    n tok/job(k) turns/agent stop!=submit workers/job posts/peer
+claude-haiku-5-5       A    296         83        10.3         0.7%         nan        nan
+claude-haiku-5-5       A4   296         91        10.5         0.0%         nan        nan
+claude-haiku-5-5       B    296         60         8.2         0.0%        1.93        nan
+claude-haiku-5-5       C    295        311         9.6         0.6%         nan       0.08
+claude-haiku-5-5       D    297        332        10.2         0.6%         nan        nan
+gpt-6-luna             A    148        161        19.4         1.4%         nan        nan
+gpt-6-luna             A4   148        178        20.7         0.0%         nan        nan
+gpt-6-luna             B    148        195        23.0         0.7%        2.99        nan
+gpt-6-luna             C    147        628        19.7         0.3%         nan       1.69
+gpt-6-luna             D    149        677        20.1         0.5%         nan        nan
+non-submit stops: {('D', 'token_cap'): 10, ('A', 'token_cap'): 4, ('C', 'token_cap'): 9, ('B', 'token_cap'): 1}

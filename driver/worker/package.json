@@ -1,0 +1,1 @@
+{ "name": "swarm-bench-worker", "private": true, "type": "module", "dependencies": { "@cloudflare/containers": "latest" } }

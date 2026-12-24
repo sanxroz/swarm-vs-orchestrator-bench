@@ -1,0 +1,25 @@
+model                              arm   n resolved    $/job $/resolved   p50s   p95s
+anthropic/claude-haiku-5-5         A   200    73.0%   0.0044     0.0060     30    159
+anthropic/claude-haiku-5-5         A4  200    74.5%   0.0049     0.0066     34    192
+anthropic/claude-haiku-5-5         B   200    72.5%   0.0077     0.0106     60    227
+anthropic/claude-haiku-5-5         C   199    74.2%   0.0167     0.0225     30    163
+anthropic/claude-haiku-5-5         D   200    74.5%   0.0176     0.0236     30    174
+openai/gpt-6-luna                  A   100    71.0%   0.0061     0.0085     51    164
+openai/gpt-6-luna                  A4  100    73.0%   0.0067     0.0092     50    167
+openai/gpt-6-luna                  B   100    71.0%   0.0175     0.0247    107    269
+openai/gpt-6-luna                  C   100    74.2%   0.0279     0.0376     48    149
+openai/gpt-6-luna                  D   100    72.8%   0.0314     0.0432     47    146
+
+anthropic/claude-haiku-5-5 C: selected patch 75.4%, best-of-4 upper bound 78.4%, , silent peers (never posted) 93%
+anthropic/claude-haiku-5-5 D: selected patch 74.5%, best-of-4 upper bound 81.5%, 
+openai/gpt-6-luna C: selected patch 75.0%, best-of-4 upper bound 77.0%, , silent peers (never posted) 5%
+openai/gpt-6-luna D: selected patch 74.0%, best-of-4 upper bound 79.0%, 
+
+anthropic/claude-haiku-5-5 A4 vs A: n=100 diff=+1.5% 95%CI [-2.0%, +5.5%] better=4 worse=3 sign-test p=1.000  cost x1.1
+anthropic/claude-haiku-5-5 B vs A: n=100 diff=-0.5% 95%CI [-4.0%, +3.0%] better=5 worse=5 sign-test p=1.000  cost x1.8
+anthropic/claude-haiku-5-5 C vs A: n=100 diff=+0.9% 95%CI [-1.4%, +3.2%] better=8 worse=8 sign-test p=1.000  cost x3.8
+anthropic/claude-haiku-5-5 D vs A: n=100 diff=+1.5% 95%CI [-0.2%, +3.4%] better=11 worse=6 sign-test p=0.332  cost x4.0
+openai/gpt-6-luna A4 vs A: n=100 diff=+2.0% 95%CI [-5.0%, +9.0%] better=7 worse=5 sign-test p=0.774  cost x1.1
+openai/gpt-6-luna B vs A: n=100 diff=+0.0% 95%CI [-6.0%, +6.0%] better=5 worse=5 sign-test p=1.000  cost x2.9
+openai/gpt-6-luna C vs A: n=100 diff=+3.2% 95%CI [-2.2%, +9.0%] better=7 worse=6 sign-test p=1.000  cost x4.6
+openai/gpt-6-luna D vs A: n=100 diff=+1.8% 95%CI [-3.5%, +7.0%] better=9 worse=7 sign-test p=0.804  cost x5.2

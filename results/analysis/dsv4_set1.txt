@@ -1,0 +1,14 @@
+model                              arm   n resolved    $/job $/resolved   p50s   p95s
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 A    50    90.0%   0.0394     0.0438    172   1284
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 A4   50    94.0%   0.0394     0.0419    135    921
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 B    50    94.0%   0.1469     0.1563    601   1503
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 C    50    94.5%   0.1680     0.1777    218    833
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 D    50    91.5%   0.2223     0.2430    300   1075
+
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 C: selected patch 96.0%, best-of-4 upper bound 96.0%, , silent peers (never posted) 58%
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 D: selected patch 92.0%, best-of-4 upper bound 94.0%, 
+
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 A4 vs A: n=50 diff=+4.0% 95%CI [+0.0%, +10.0%] better=2 worse=0 sign-test p=0.500  cost x1.0
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 B vs A: n=50 diff=+4.0% 95%CI [+0.0%, +10.0%] better=2 worse=0 sign-test p=0.500  cost x3.7
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 C vs A: n=50 diff=+4.5% 95%CI [-2.0%, +12.0%] better=3 worse=2 sign-test p=1.000  cost x4.3
+cf/@cf/deepseek-ai/deepseek-v4.1-flash-1214 D vs A: n=50 diff=+1.5% 95%CI [-4.0%, +8.5%] better=2 worse=3 sign-test p=1.000  cost x5.6

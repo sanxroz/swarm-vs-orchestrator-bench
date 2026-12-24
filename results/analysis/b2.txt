@@ -1,0 +1,4 @@
+model                              arm   n resolved    $/job $/resolved   p50s   p95s
+cf/@cf/zai-org/glm-5.3             B2   60    75.0%   0.4873     0.6498    327   1603
+
+

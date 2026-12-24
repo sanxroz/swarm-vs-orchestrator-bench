@@ -1,0 +1,6 @@
+model                              arm   n resolved    $/job $/resolved   p50s   p95s
+anthropic/claude-sonnet-5-5        A    20    80.0%   0.1223     0.1529     31   1321
+anthropic/claude-sonnet-5-5        B    20    65.0%   0.1296     0.1993     47    612
+
+
+anthropic/claude-sonnet-5-5 B vs A: n=20 diff=-15.0% 95%CI [-30.0%, +0.0%] better=0 worse=3 sign-test p=0.250  cost x1.1

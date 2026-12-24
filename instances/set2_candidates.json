@@ -1,0 +1,578 @@
+[
+ {
+  "instance_id": "conan-io__conan-19604",
+  "repo": "conan-io/conan",
+  "image": "swerebench/sweb.eval.x86_64.conan-io_1776_conan-19604:latest",
+  "created_at": "2026-02-11 16:04:19",
+  "n_f2p": 1,
+  "n_p2p": 0,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "sqlfluff__sqlfluff-7615",
+  "repo": "sqlfluff/sqlfluff",
+  "image": "swerebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-7615:latest",
+  "created_at": "2026-03-15 12:31:18",
+  "n_f2p": 1,
+  "n_p2p": 24,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "python-scim__scim2-models-139_interface",
+  "repo": "python-scim/scim2-models",
+  "image": "swerebench/sweb.eval.x86_64.python-scim_1776_scim2-models-139_interface:latest",
+  "created_at": "2026-04-03 08:06:17",
+  "n_f2p": 9,
+  "n_p2p": 0,
+  "gold_files": 5
+ },
+ {
+  "instance_id": "hkuds__openharness-217",
+  "repo": "HKUDS/OpenHarness",
+  "image": "swerebench/sweb.eval.x86_64.hkuds_1776_openharness-217:latest",
+  "created_at": "2026-04-30 00:28:27",
+  "n_f2p": 6,
+  "n_p2p": 2,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "tox-dev__tox-3931",
+  "repo": "tox-dev/tox",
+  "image": "swerebench/sweb.eval.x86_64.tox-dev_1776_tox-3931:latest",
+  "created_at": "2026-05-01 15:37:40",
+  "n_f2p": 1,
+  "n_p2p": 2,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "huggingface__trl-5135",
+  "repo": "huggingface/trl",
+  "image": "swerebench/sweb.eval.x86_64.huggingface_1776_trl-5135:latest",
+  "created_at": "2026-02-20 10:46:54",
+  "n_f2p": 6,
+  "n_p2p": 1,
+  "gold_files": 7
+ },
+ {
+  "instance_id": "jmcgeheeiv__pyfakefs-1286",
+  "repo": "jmcgeheeiv/pyfakefs",
+  "image": "swerebench/sweb.eval.x86_64.jmcgeheeiv_1776_pyfakefs-1286:latest",
+  "created_at": "2026-02-22 08:19:23",
+  "n_f2p": 28,
+  "n_p2p": 0,
+  "gold_files": 8
+ },
+ {
+  "instance_id": "pypa__twine-1309",
+  "repo": "pypa/twine",
+  "image": "swerebench/sweb.eval.x86_64.pypa_1776_twine-1309:latest",
+  "created_at": "2026-04-17 17:23:13",
+  "n_f2p": 1,
+  "n_p2p": 3,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "alibaba__opensandbox-426",
+  "repo": "alibaba/OpenSandbox",
+  "image": "swerebench/sweb.eval.x86_64.alibaba_1776_opensandbox-426:latest",
+  "created_at": "2026-03-11 12:47:51",
+  "n_f2p": 6,
+  "n_p2p": 51,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "graphistry__pygraphistry-1107_interface",
+  "repo": "graphistry/pygraphistry",
+  "image": "swerebench/sweb.eval.x86_64.graphistry_1776_pygraphistry-1107_interface:latest",
+  "created_at": "2026-04-08 23:33:51",
+  "n_f2p": 7,
+  "n_p2p": 0,
+  "gold_files": 4
+ },
+ {
+  "instance_id": "pyinfra-dev__pyinfra-1665",
+  "repo": "pyinfra-dev/pyinfra",
+  "image": "swerebench/sweb.eval.x86_64.pyinfra-dev_1776_pyinfra-1665:latest",
+  "created_at": "2026-04-14 07:06:21",
+  "n_f2p": 1,
+  "n_p2p": 33,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "schemathesis__schemathesis-3933",
+  "repo": "schemathesis/schemathesis",
+  "image": "swerebench/sweb.eval.x86_64.schemathesis_1776_schemathesis-3933:latest",
+  "created_at": "2026-05-04 09:43:10",
+  "n_f2p": 1,
+  "n_p2p": 96,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64816",
+  "repo": "pandas-dev/pandas",
+  "image": "swerebench/sweb.eval.x86_64.pandas-dev_1776_pandas-64816:latest",
+  "created_at": "2026-03-24 01:27:57",
+  "n_f2p": 1,
+  "n_p2p": 131,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "aws-cloudformation__cfn-python-lint-4368",
+  "repo": "aws-cloudformation/cfn-python-lint",
+  "image": "swerebench/sweb.eval.x86_64.aws-cloudformation_1776_cfn-python-lint-4368:latest",
+  "created_at": "2026-02-10 20:18:02",
+  "n_f2p": 2,
+  "n_p2p": 7,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "narwhals-dev__narwhals-3480",
+  "repo": "narwhals-dev/narwhals",
+  "image": "swerebench/sweb.eval.x86_64.narwhals-dev_1776_narwhals-3480:latest",
+  "created_at": "2026-02-19 15:51:39",
+  "n_f2p": 8,
+  "n_p2p": 98,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "tox-dev__tox-3810",
+  "repo": "tox-dev/tox",
+  "image": "swerebench/sweb.eval.x86_64.tox-dev_1776_tox-3810:latest",
+  "created_at": "2026-02-22 06:43:19",
+  "n_f2p": 1,
+  "n_p2p": 29,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "skypilot-org__skypilot-8908",
+  "repo": "skypilot-org/skypilot",
+  "image": "swerebench/sweb.eval.x86_64.skypilot-org_1776_skypilot-8908:latest",
+  "created_at": "2026-02-24 16:48:18",
+  "n_f2p": 1,
+  "n_p2p": 27,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "marimo-team__marimo-8401",
+  "repo": "marimo-team/marimo",
+  "image": "swerebench/sweb.eval.x86_64.marimo-team_1776_marimo-8401:latest",
+  "created_at": "2026-02-20 22:10:54",
+  "n_f2p": 1,
+  "n_p2p": 49,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "conan-io__conan-19750",
+  "repo": "conan-io/conan",
+  "image": "swerebench/sweb.eval.x86_64.conan-io_1776_conan-19750:latest",
+  "created_at": "2026-03-13 10:20:23",
+  "n_f2p": 1,
+  "n_p2p": 18,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "joshuadavidthomas__django-bird-239",
+  "repo": "joshuadavidthomas/django-bird",
+  "image": "swerebench/sweb.eval.x86_64.joshuadavidthomas_1776_django-bird-239:latest",
+  "created_at": "2026-02-11 06:20:26",
+  "n_f2p": 1,
+  "n_p2p": 58,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "aallan__vera-662_interface",
+  "repo": "aallan/vera",
+  "image": "swerebench/sweb.eval.x86_64.aallan_1776_vera-662_interface:latest",
+  "created_at": "2026-05-12 08:07:53",
+  "n_f2p": 2,
+  "n_p2p": 1099,
+  "gold_files": 15
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64797",
+  "repo": "pandas-dev/pandas",
+  "image": "swerebench/sweb.eval.x86_64.pandas-dev_1776_pandas-64797:latest",
+  "created_at": "2026-03-23 21:01:03",
+  "n_f2p": 2,
+  "n_p2p": 2001,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "cs-si__eodag-2176",
+  "repo": "CS-SI/eodag",
+  "image": "swerebench/sweb.eval.x86_64.cs-si_1776_eodag-2176:latest",
+  "created_at": "2026-05-11 10:01:25",
+  "n_f2p": 1,
+  "n_p2p": 123,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "pycqa__isort-2491",
+  "repo": "PyCQA/isort",
+  "image": "swerebench/sweb.eval.x86_64.pycqa_1776_isort-2491:latest",
+  "created_at": "2026-03-12 21:21:11",
+  "n_f2p": 1,
+  "n_p2p": 73,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "python-wheel-build__fromager-1106",
+  "repo": "python-wheel-build/fromager",
+  "image": "swerebench/sweb.eval.x86_64.python-wheel-build_1776_fromager-1106:latest",
+  "created_at": "2026-05-04 11:13:36",
+  "n_f2p": 5,
+  "n_p2p": 16,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "dagster-io__dagster-33605",
+  "repo": "dagster-io/dagster",
+  "image": "swerebench/sweb.eval.x86_64.dagster-io_1776_dagster-33605:latest",
+  "created_at": "2026-03-15 15:42:33",
+  "n_f2p": 1,
+  "n_p2p": 28,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "huggingface__huggingface_hub-4056",
+  "repo": "huggingface/huggingface_hub",
+  "image": "swerebench/sweb.eval.x86_64.huggingface_1776_huggingface_hub-4056:latest",
+  "created_at": "2026-04-06 15:39:13",
+  "n_f2p": 2,
+  "n_p2p": 19,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "getmoto__moto-9727",
+  "repo": "getmoto/moto",
+  "image": "swerebench/sweb.eval.x86_64.getmoto_1776_moto-9727:latest",
+  "created_at": "2026-02-09 16:57:30",
+  "n_f2p": 1,
+  "n_p2p": 30,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "docling-project__docling-2983",
+  "repo": "docling-project/docling",
+  "image": "swerebench/sweb.eval.x86_64.docling-project_1776_docling-2983:latest",
+  "created_at": "2026-02-12 00:31:36",
+  "n_f2p": 1,
+  "n_p2p": 1,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "mempalace__mempalace-1004",
+  "repo": "MemPalace/mempalace",
+  "image": "swerebench/sweb.eval.x86_64.mempalace_1776_mempalace-1004:latest",
+  "created_at": "2026-04-18 17:52:28",
+  "n_f2p": 2,
+  "n_p2p": 36,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "pytest-dev__pyfakefs-1286",
+  "repo": "pytest-dev/pyfakefs",
+  "image": "swerebench/sweb.eval.x86_64.pytest-dev_1776_pyfakefs-1286:latest",
+  "created_at": "2026-02-22 08:19:23",
+  "n_f2p": 28,
+  "n_p2p": 0,
+  "gold_files": 8
+ },
+ {
+  "instance_id": "zauberzeug__nicegui-5858",
+  "repo": "zauberzeug/nicegui",
+  "image": "swerebench/sweb.eval.x86_64.zauberzeug_1776_nicegui-5858:latest",
+  "created_at": "2026-03-09 16:34:24",
+  "n_f2p": 2,
+  "n_p2p": 3,
+  "gold_files": 4
+ },
+ {
+  "instance_id": "vprusso__toqito-1538",
+  "repo": "vprusso/toqito",
+  "image": "swerebench/sweb.eval.x86_64.vprusso_1776_toqito-1538:latest",
+  "created_at": "2026-04-22 15:23:30",
+  "n_f2p": 15,
+  "n_p2p": 16,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "ucfopen__canvasapi-716",
+  "repo": "ucfopen/canvasapi",
+  "image": "swerebench/sweb.eval.x86_64.ucfopen_1776_canvasapi-716:latest",
+  "created_at": "2026-03-31 19:11:13",
+  "n_f2p": 2,
+  "n_p2p": 60,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "packit__packit-2684",
+  "repo": "packit/packit",
+  "image": "swerebench/sweb.eval.x86_64.packit_1776_packit-2684:latest",
+  "created_at": "2026-02-10 15:25:33",
+  "n_f2p": 3,
+  "n_p2p": 51,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "alibaba__opensandbox-816",
+  "repo": "alibaba/OpenSandbox",
+  "image": "swerebench/sweb.eval.x86_64.alibaba_1776_opensandbox-816:latest",
+  "created_at": "2026-04-29 07:35:36",
+  "n_f2p": 1,
+  "n_p2p": 108,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "pandas-dev__pandas-64796",
+  "repo": "pandas-dev/pandas",
+  "image": "swerebench/sweb.eval.x86_64.pandas-dev_1776_pandas-64796:latest",
+  "created_at": "2026-03-23 21:00:36",
+  "n_f2p": 12,
+  "n_p2p": 511,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "geopython__pygeoapi-2338",
+  "repo": "geopython/pygeoapi",
+  "image": "swerebench/sweb.eval.x86_64.geopython_1776_pygeoapi-2338:latest",
+  "created_at": "2026-05-11 03:12:03",
+  "n_f2p": 5,
+  "n_p2p": 40,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "tobymao__sqlglot-6991",
+  "repo": "tobymao/sqlglot",
+  "image": "swerebench/sweb.eval.x86_64.tobymao_1776_sqlglot-6991:latest",
+  "created_at": "2026-02-06 14:31:53",
+  "n_f2p": 1,
+  "n_p2p": 24,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "tox-dev__tox-3904",
+  "repo": "tox-dev/tox",
+  "image": "swerebench/sweb.eval.x86_64.tox-dev_1776_tox-3904:latest",
+  "created_at": "2026-03-26 04:52:51",
+  "n_f2p": 2,
+  "n_p2p": 166,
+  "gold_files": 4
+ },
+ {
+  "instance_id": "pyinfra-dev__pyinfra-1630",
+  "repo": "pyinfra-dev/pyinfra",
+  "image": "swerebench/sweb.eval.x86_64.pyinfra-dev_1776_pyinfra-1630:latest",
+  "created_at": "2026-03-24 13:55:45",
+  "n_f2p": 7,
+  "n_p2p": 4,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "databricks__dbt-databricks-1428",
+  "repo": "databricks/dbt-databricks",
+  "image": "swerebench/sweb.eval.x86_64.databricks_1776_dbt-databricks-1428:latest",
+  "created_at": "2026-04-27 19:20:43",
+  "n_f2p": 2,
+  "n_p2p": 60,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "opsmill__infrahub-8407",
+  "repo": "opsmill/infrahub",
+  "image": "swerebench/sweb.eval.x86_64.opsmill_1776_infrahub-8407:latest",
+  "created_at": "2026-02-17 23:38:36",
+  "n_f2p": 1,
+  "n_p2p": 26,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "litestar-org__advanced-alchemy-673_interface",
+  "repo": "litestar-org/advanced-alchemy",
+  "image": "swerebench/sweb.eval.x86_64.litestar-org_1776_advanced-alchemy-673_interface:latest",
+  "created_at": "2026-02-06 21:58:50",
+  "n_f2p": 3,
+  "n_p2p": 171,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "pallets__click-3239",
+  "repo": "pallets/click",
+  "image": "swerebench/sweb.eval.x86_64.pallets_1776_click-3239:latest",
+  "created_at": "2026-03-02 07:53:49",
+  "n_f2p": 4,
+  "n_p2p": 694,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "itsdnns__docsight-437",
+  "repo": "itsDNNS/docsight",
+  "image": "swerebench/sweb.eval.x86_64.itsdnns_1776_docsight-437:latest",
+  "created_at": "2026-05-06 09:32:16",
+  "n_f2p": 5,
+  "n_p2p": 40,
+  "gold_files": 6
+ },
+ {
+  "instance_id": "scikit-learn__scikit-learn-33168",
+  "repo": "scikit-learn/scikit-learn",
+  "image": "swerebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-33168:latest",
+  "created_at": "2026-02-01 21:08:10",
+  "n_f2p": 1,
+  "n_p2p": 68,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "koxudaxi__datamodel-code-generator-3046",
+  "repo": "koxudaxi/datamodel-code-generator",
+  "image": "swerebench/sweb.eval.x86_64.koxudaxi_1776_datamodel-code-generator-3046:latest",
+  "created_at": "2026-03-10 16:48:04",
+  "n_f2p": 4,
+  "n_p2p": 514,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "azure-samples__azure-search-openai-demo-3025",
+  "repo": "Azure-Samples/azure-search-openai-demo",
+  "image": "swerebench/sweb.eval.x86_64.azure-samples_1776_azure-search-openai-demo-3025:latest",
+  "created_at": "2026-04-06 23:17:47",
+  "n_f2p": 2,
+  "n_p2p": 5,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "pypa__build-1027",
+  "repo": "pypa/build",
+  "image": "swerebench/sweb.eval.x86_64.pypa_1776_build-1027:latest",
+  "created_at": "2026-04-10 18:48:38",
+  "n_f2p": 4,
+  "n_p2p": 60,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "huggingface__transformers-43721_interface",
+  "repo": "huggingface/transformers",
+  "image": "swerebench/sweb.eval.x86_64.huggingface_1776_transformers-43721_interface:latest",
+  "created_at": "2026-02-03 20:01:08",
+  "n_f2p": 2,
+  "n_p2p": 0,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "schemathesis__schemathesis-3778",
+  "repo": "schemathesis/schemathesis",
+  "image": "swerebench/sweb.eval.x86_64.schemathesis_1776_schemathesis-3778:latest",
+  "created_at": "2026-04-21 11:18:39",
+  "n_f2p": 1,
+  "n_p2p": 142,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "optuna__optuna-6428",
+  "repo": "optuna/optuna",
+  "image": "swerebench/sweb.eval.x86_64.optuna_1776_optuna-6428:latest",
+  "created_at": "2026-02-09 05:12:21",
+  "n_f2p": 1,
+  "n_p2p": 17,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "vprusso__toqito-1484_interface",
+  "repo": "vprusso/toqito",
+  "image": "swerebench/sweb.eval.x86_64.vprusso_1776_toqito-1484_interface:latest",
+  "created_at": "2026-03-19 11:41:16",
+  "n_f2p": 15,
+  "n_p2p": 0,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "open-telemetry__opentelemetry-python-4891",
+  "repo": "open-telemetry/opentelemetry-python",
+  "image": "swerebench/sweb.eval.x86_64.open-telemetry_1776_opentelemetry-python-4891:latest",
+  "created_at": "2026-02-01 11:56:11",
+  "n_f2p": 1,
+  "n_p2p": 16,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "nilearn__nilearn-6031_interface",
+  "repo": "nilearn/nilearn",
+  "image": "swerebench/sweb.eval.x86_64.nilearn_1776_nilearn-6031_interface:latest",
+  "created_at": "2026-02-17 22:03:22",
+  "n_f2p": 44,
+  "n_p2p": 0,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "zarr-developers__virtualizarr-979",
+  "repo": "zarr-developers/VirtualiZarr",
+  "image": "swerebench/sweb.eval.x86_64.zarr-developers_1776_virtualizarr-979:latest",
+  "created_at": "2026-04-24 16:09:18",
+  "n_f2p": 3,
+  "n_p2p": 10,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "containers__ramalama-2487",
+  "repo": "containers/ramalama",
+  "image": "swerebench/sweb.eval.x86_64.containers_1776_ramalama-2487:latest",
+  "created_at": "2026-03-05 10:57:45",
+  "n_f2p": 1,
+  "n_p2p": 51,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "sqlfluff__sqlfluff-7622",
+  "repo": "sqlfluff/sqlfluff",
+  "image": "swerebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-7622:latest",
+  "created_at": "2026-03-16 15:50:33",
+  "n_f2p": 1,
+  "n_p2p": 29,
+  "gold_files": 3
+ },
+ {
+  "instance_id": "tox-dev__sphinx-autodoc-typehints-606",
+  "repo": "tox-dev/sphinx-autodoc-typehints",
+  "image": "swerebench/sweb.eval.x86_64.tox-dev_1776_sphinx-autodoc-typehints-606:latest",
+  "created_at": "2026-02-17 21:27:55",
+  "n_f2p": 1,
+  "n_p2p": 83,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "omni-us__jsonargparse-839",
+  "repo": "omni-us/jsonargparse",
+  "image": "swerebench/sweb.eval.x86_64.omni-us_1776_jsonargparse-839:latest",
+  "created_at": "2026-02-02 06:14:29",
+  "n_f2p": 1,
+  "n_p2p": 53,
+  "gold_files": 2
+ },
+ {
+  "instance_id": "ultraplot__ultraplot-696",
+  "repo": "Ultraplot/UltraPlot",
+  "image": "swerebench/sweb.eval.x86_64.ultraplot_1776_ultraplot-696:latest",
+  "created_at": "2026-04-16 22:58:14",
+  "n_f2p": 2,
+  "n_p2p": 49,
+  "gold_files": 1
+ },
+ {
+  "instance_id": "koxudaxi__datamodel-code-generator-3071",
+  "repo": "koxudaxi/datamodel-code-generator",
+  "image": "swerebench/sweb.eval.x86_64.koxudaxi_1776_datamodel-code-generator-3071:latest",
+  "created_at": "2026-04-04 07:33:36",
+  "n_f2p": 8,
+  "n_p2p": 524,
+  "gold_files": 4
+ },
+ {
+  "instance_id": "hiero-ledger__hiero-sdk-python-1914_interface",
+  "repo": "hiero-ledger/hiero-sdk-python",
+  "image": "swerebench/sweb.eval.x86_64.hiero-ledger_1776_hiero-sdk-python-1914_interface:latest",
+  "created_at": "2026-03-06 14:12:44",
+  "n_f2p": 12,
+  "n_p2p": 9,
+  "gold_files": 2
+ }
+]

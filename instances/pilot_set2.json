@@ -1,0 +1,17 @@
+[
+ "pyinfra-dev__pyinfra-1665",
+ "databricks__dbt-databricks-1428",
+ "itsdnns__docsight-437",
+ "pypa__twine-1309",
+ "getmoto__moto-9727",
+ "joshuadavidthomas__django-bird-239",
+ "ucfopen__canvasapi-716",
+ "azure-samples__azure-search-openai-demo-3025",
+ "dagster-io__dagster-33605",
+ "tox-dev__tox-3931",
+ "aws-cloudformation__cfn-python-lint-4368",
+ "jmcgeheeiv__pyfakefs-1286",
+ "python-wheel-build__fromager-1106",
+ "python-scim__scim2-models-139_interface",
+ "mempalace__mempalace-1004"
+]
