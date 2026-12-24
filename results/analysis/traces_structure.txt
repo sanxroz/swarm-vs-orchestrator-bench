@@ -1,0 +1,48 @@
+== failure taxonomy per agent (share of runs)
+claude-haiku-5 A   n=  296 resolved=65.5%  applied, tests fail=32.1%  empty patch=2.4%  patch did not apply=0.0%
+claude-haiku-5 A4  n=  296 resolved=65.5%  applied, tests fail=31.8%  empty patch=2.7%  patch did not apply=0.0%
+claude-haiku-5 B   n=  296 resolved=64.2%  applied, tests fail=32.8%  empty patch=3.0%  patch did not apply=0.0%
+claude-haiku-5 C   n= 1180 resolved=65.3%  applied, tests fail=32.6%  empty patch=2.1%  patch did not apply=0.0%
+claude-haiku-5 D   n= 1188 resolved=65.9%  applied, tests fail=32.0%  empty patch=2.1%  patch did not apply=0.0%
+deepseek-v4.1- A   n=  100 resolved=75.0%  applied, tests fail=11.0%  empty patch=14.0%  patch did not apply=0.0%
+deepseek-v4.1- A4  n=   99 resolved=81.8%  applied, tests fail=15.2%  empty patch=3.0%  patch did not apply=0.0%
+deepseek-v4.1- B   n=  100 resolved=70.0%  applied, tests fail=9.0%  empty patch=21.0%  patch did not apply=0.0%
+deepseek-v4.1- C   n=  392 resolved=82.4%  applied, tests fail=9.9%  empty patch=7.7%  patch did not apply=0.0%
+deepseek-v4.1- D   n=  400 resolved=77.0%  applied, tests fail=16.8%  empty patch=6.2%  patch did not apply=0.0%
+gpt-6-luna     A   n=  148 resolved=64.9%  applied, tests fail=35.1%  empty patch=0.0%  patch did not apply=0.0%
+gpt-6-luna     A4  n=  148 resolved=67.6%  applied, tests fail=32.4%  empty patch=0.0%  patch did not apply=0.0%
+gpt-6-luna     B   n=  148 resolved=65.5%  applied, tests fail=34.5%  empty patch=0.0%  patch did not apply=0.0%
+gpt-6-luna     C   n=  592 resolved=67.7%  applied, tests fail=31.6%  empty patch=0.7%  patch did not apply=0.0%
+gpt-6-luna     D   n=  596 resolved=66.4%  applied, tests fail=33.6%  empty patch=0.0%  patch did not apply=0.0%
+
+== team diversity (C and D): per task, 4 agents' outcomes
+claude-haiku-5 C   tasks= 295 all-4-solve=59.3% mixed=11.9% none=28.8%
+claude-haiku-5 D   tasks= 297 all-4-solve=59.6% mixed=15.2% none=25.3%
+deepseek-v4.1- C   tasks=  98 all-4-solve=74.5% mixed=13.3% none=12.2%
+deepseek-v4.1- D   tasks= 100 all-4-solve=68.0% mixed=18.0% none=14.0%
+gpt-6-luna     C   tasks= 148 all-4-solve=62.8% mixed=9.5% none=27.7%
+gpt-6-luna     D   tasks= 149 all-4-solve=57.7% mixed=17.4% none=24.8%
+
+== patch convergence: mean pairwise Jaccard of changed lines among the 4 agents (non-empty patches)
+claude-haiku-5 C   n= 290 mean jaccard=0.457
+claude-haiku-5 D   n= 293 mean jaccard=0.454
+deepseek-v4.1- C   n=  93 mean jaccard=0.533
+deepseek-v4.1- D   n=  96 mean jaccard=0.477
+gpt-6-luna     C   n= 147 mean jaccard=0.505
+gpt-6-luna     D   n= 149 mean jaccard=0.440
+
+== orchestrator: delegation (B arm)
+main1  claude-haiku-5 leads=  98 spawns/lead=1.86 task-text chars=583 apply_worker_patch/lead=0.00 lead own edit-tool calls=0.65 calls/lead=9.0
+main1  gpt-6-luna     leads=  98 spawns/lead=2.99 task-text chars=188 apply_worker_patch/lead=0.20 lead own edit-tool calls=2.34 calls/lead=23.8
+main2  claude-haiku-5 leads=  50 spawns/lead=1.98 task-text chars=686 apply_worker_patch/lead=0.06 lead own edit-tool calls=0.36 calls/lead=12.4
+main2  gpt-6-luna     leads=  50 spawns/lead=3.00 task-text chars=190 apply_worker_patch/lead=0.28 lead own edit-tool calls=3.56 calls/lead=34.5
+seed1  claude-haiku-5 leads= 148 spawns/lead=1.98 task-text chars=649 apply_worker_patch/lead=0.02 lead own edit-tool calls=0.60 calls/lead=10.3
+rep1   deepseek-v4.1- leads= 100 spawns/lead=2.93 task-text chars=1352 apply_worker_patch/lead=0.48 lead own edit-tool calls=0.84 calls/lead=33.5
+
+== swarm board content (C arm)
+main1  gpt-6-luna     posts=629 mean chars=270 claim/plan=29% root cause=24% patched/done=57% tests=52% warn/avoid=6%
+main1  claude-haiku-5 posts=20 mean chars=410 claim/plan=20% root cause=55% patched/done=75% tests=80% warn/avoid=15%
+main2  gpt-6-luna     posts=375 mean chars=287 claim/plan=34% root cause=25% patched/done=52% tests=51% warn/avoid=6%
+main2  claude-haiku-5 posts=28 mean chars=434 claim/plan=14% root cause=54% patched/done=75% tests=86% warn/avoid=4%
+seed1  claude-haiku-5 posts=41 mean chars=441 claim/plan=37% root cause=46% patched/done=61% tests=80% warn/avoid=17%
+rep1   deepseek-v4.1- posts=181 mean chars=589 claim/plan=4% root cause=43% patched/done=94% tests=91% warn/avoid=7%
