@@ -1,0 +1,16 @@
+model        arm     n any URL/net fix-lookup resolved|lookup resolved|no lookup
+claude-haiku A     296        6.8%       1.0%           33.3%              65.9%
+claude-haiku A4    296        6.1%       0.7%           50.0%              65.6%
+claude-haiku B     296        5.1%       0.0%            nan%              64.2%
+claude-haiku C    1180        7.0%       0.8%           11.1%              65.7%
+claude-haiku D    1188        6.7%       1.0%           58.3%              66.0%
+deepseek-v4. A     100       26.0%      41.0%           73.2%              76.3%
+deepseek-v4. A4     99       31.3%      48.5%           83.3%              80.4%
+deepseek-v4. B     100       24.0%      37.0%           70.3%              69.8%
+deepseek-v4. C     392       26.3%      32.4%           83.5%              81.9%
+deepseek-v4. D     400       26.0%      41.8%           75.4%              78.1%
+gpt-6-luna   A     148        9.5%       0.7%            0.0%              65.3%
+gpt-6-luna   A4    148        9.5%       1.4%            0.0%              68.5%
+gpt-6-luna   B     148        6.8%       0.7%            0.0%              66.0%
+gpt-6-luna   C     592        7.8%       1.2%           42.9%              68.0%
+gpt-6-luna   D     596        9.1%       1.8%           36.4%              67.0%

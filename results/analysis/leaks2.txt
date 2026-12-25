@@ -1,0 +1,18 @@
+model        arm     n net attempt net worked saw gold lines (>=50%) resolved | saw
+claude-haiku A     296        2.0%       2.0%                   0.0%           nan%
+claude-haiku A4    296        1.7%       1.7%                   0.0%           nan%
+claude-haiku B     296        1.0%       1.0%                   0.0%           nan%
+claude-haiku C    1180        2.0%       2.0%                   0.0%           nan%
+claude-haiku D    1188        2.2%       2.2%                   0.0%           nan%
+deepseek-v4. A     100       25.0%      25.0%                  12.0%         100.0%
+deepseek-v4. A4     99       30.3%      30.3%                   9.1%         100.0%
+deepseek-v4. B     100       24.0%      24.0%                   5.0%         100.0%
+deepseek-v4. C     392       23.7%      23.7%                   7.7%          96.7%
+deepseek-v4. D     400       24.0%      24.0%                   8.2%          97.0%
+gpt-6-luna   A     148        1.4%       1.4%                   0.0%           nan%
+gpt-6-luna   A4    148        0.7%       0.7%                   0.0%           nan%
+gpt-6-luna   B     148        2.0%       2.0%                   0.0%           nan%
+gpt-6-luna   C     592        1.5%       1.5%                   0.0%           nan%
+gpt-6-luna   D     596        1.7%       1.7%                   0.0%           nan%
+
+leaked runs: 89 instances: 30

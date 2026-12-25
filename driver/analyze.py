@@ -10,8 +10,12 @@ S1 = {x["instance_id"]: x for x in json.load(open(f"{root}/instances/set1.json")
 S2 = {x["instance_id"]: x for x in json.load(open(f"{root}/instances/set2_candidates.json"))}
 
 
+LEAKED = {d[4] for d in json.load(open(f"{root}/results/analysis/leak_detected.json"))} if opt.get("--exclude-leaked") == "1" else set()
+
+
 def keep(r):
     i = r["instance"]
+    if i in LEAKED: return False
     if opt.get("--set") == "1" and i not in S1: return False
     if opt.get("--set") == "2" and i not in S2: return False
     meta = S1.get(i) or S2.get(i) or {}

@@ -1,6 +1,6 @@
 # Swarm vs orchestrator vs one agent: what is worth paying for?
 
-**Short answer.** On Python bug fixing (SWE-bench Verified plus 50 newer SWE-rebench tasks), no coordination pattern beat one agent that was given the same total token budget. Across 2918 scored jobs (6179 agent runs), every gap between a team and a single agent was inside noise, except one: on DeepSeek, the swarm and the 4x-budget single agent both beat the plain single agent, and their gap to each other is zero. Teams cost 1.7x to 5x more per job. If you have budget to spend, raise one agent's token cap before you build a team.
+**Short answer.** On Python bug fixing (SWE-bench Verified plus 50 newer SWE-rebench tasks), no coordination pattern beat one agent that was given the same total token budget. Across 2918 scored jobs, every gap between a team and a single agent was inside noise; the one apparent exception (a DeepSeek swarm and 4x-budget single agent beating a plain single agent) disappears once tasks where DeepSeek looked up the upstream fix over the open network are removed (see Validity). Teams cost 1.7x to 5x more per job. If you have budget to spend, raise one agent's token cap before you build a team. Read `ANALYSIS.md` for why.
 
 Written 2026-12-24. Pre-registration: `PREREG.md` (written before the first headline run; deviations listed at the end of that file and repeated below).
 
@@ -41,12 +41,13 @@ Paired difference versus A (95% bootstrap interval over tasks; the sign test on 
 | Haiku (n=148) | +0.0 [-3.0, +3.0] | -1.4 [-5.1, +2.0] | -0.5 [-3.0, +1.9] | +0.3 [-1.8, +2.1] |
 | Luna (n=148) | +2.7 [-3.4, +8.8] | +0.7 [-4.7, +6.1] | +2.9 [-1.9, +7.8] | +1.4 [-3.2, +5.9] |
 | DeepSeek (n≈100) | +6.1 [0.0, +13.1] | -5.0 [-13.0, +3.0] | +6.9 [+0.5, +13.8] | +2.0 [-3.2, +7.5] |
+| DeepSeek, 30 leak-affected tasks removed (n≈70) | +5.8 [-1.4, +14.5] | -8.6 [-17.1, 0.0] | +5.5 [-1.1, +12.5] | +2.9 [-1.8, +7.9] |
 
 Selected patch (agreement rule) vs the average agent: Haiku C 65.1%, D 64.9%; Luna C 68.0%, D 68.2%; DeepSeek C 82.7%, D 77.0%. Best-of-4 upper bound: Haiku 71.2/74.7, Luna 72.8/75.0, DeepSeek 87.8/86.0 (C/D). Picking by agreement recovers none of that gap on Haiku or Luna.
 
 ## Hypotheses
 
-- **H1 (A4 matches a team; a team needs +10 points to count).** Supported. No team arm beat A4 on any model, and no team arm beat A by 10 points anywhere. On DeepSeek, C beat A by 6.9 points but A4 beat A by 6.1 at a quarter of the cost, so compute explains the gain, not coordination.
+- **H1 (A4 matches a team; a team needs +10 points to count).** Supported. No team arm beat A4 on any model, and no team arm beat A by 10 points anywhere. On DeepSeek, C beat A by 6.9 points (5.5, interval including zero, once leak-affected tasks are removed) but A4 beat A by about the same at a quarter of the cost, so compute explains the gain, not coordination.
 - **H2 (B helps on multi-file tasks only).** Not supported. Haiku multi-file (n=48 per arm): B -3.1 [-12.5, +5.2] vs A; Luna multi-file: B +2.1 [-10.4, +14.6]. Single-file: B -0.5 and 0.0. No arm helps more on multi-file tasks than on single-file ones.
 - **H3 (a swarm that under-communicates is no better than D).** Supported. 92% of Haiku peers never posted to the board, and Haiku C equals D (65.3 vs 65.8). Luna peers post often (4% silent, 1.7 posts per peer) and C still ties D (68.2 vs 66.2). DeepSeek is the only place C > D (82.4 vs 77.0; 54% silent peers), a +5-point gap that the interval cannot separate from zero.
 - **H4 (cost per resolved task favors the single agent).** Supported. A or A4 is cheapest per resolved task on every model (A4 on DeepSeek, where the cap binds). A4 costs about 1.0x to 1.1x of A per job.
@@ -73,6 +74,16 @@ Scripts: `driver/traces.py`, `driver/traces2.py`; outputs in `results/analysis/t
 5. **Agents that resolve a task do it with fewer turns.** Haiku: 7.4 to 9.3 turns on resolved runs vs 9.8 to 12.9 on unresolved ones, in every arm. Luna: 16.4 to 20.5 vs 24.3 to 27.6. Long runs are a signal that the agent is lost, not that it is working harder toward a fix.
 6. **Board content, Luna.** 1,004 posts across 148 tasks, mean 270 to 287 characters: 52 to 57% report a patch, 51 to 52% mention tests, 24 to 25% state a root cause, only 6% warn or deconflict. Peers broadcast status; they do not divide the work. Haiku and DeepSeek post less (8% of Haiku peers post; DeepSeek 46%), but DeepSeek posts are longer (589 characters, 94% report a patch, 91% mention tests).
 7. **Haiku edits through shell heredocs.** In single-agent runs 668 bash calls vs 17 uses of `edit_file`. Edit-tool counts therefore understate its edits; this is why the edit-tool numbers in `traces_behavior.txt` are shown only as a diagnostic.
+
+## Validity: the sandbox had open internet (found during trace review)
+
+The containers were created with outbound internet (the agent needs it only to reach the proxy). Nothing in the prompt mentions it, but agents can use it. A trace search (`driver/leaks.py`, `driver/leaks2.py`) found:
+
+- Haiku and Luna almost never use it (about 1 to 2% of runs fetch anything, and none ever displayed the gold fix).
+- DeepSeek uses it in 24 to 30% of runs: it clones the upstream repository, queries the GitHub API, searches commit history for the fix commit, and pulls newer package releases. In 5 to 12% of its runs (per arm) a command output contained at least half of the gold patch's added lines (lower bound; only lines of 25+ characters were counted). Those runs resolved 97 to 100%. 30 tasks are affected in at least one DeepSeek run.
+- Removing those 30 tasks, DeepSeek A is 74.3% (it was 75.0%), so the headline level hardly moved, but the arm comparisons change: swarm vs single is +5.5 [-1.1, +12.5] instead of +6.9 [+0.5, +13.8], and the orchestrator is -8.6 [-17.1, 0.0]. On the removed tasks alone DeepSeek A scores 76.7% vs Haiku 50.0%, on the other 70 tasks 74.3% vs 65.7%. So DeepSeek's lead over Haiku is real but about 6 points smaller than the raw numbers say.
+
+The detector misses other forms of lookup (reading upstream code without printing it, installing a newer release). Treat DeepSeek absolute numbers as an upper bound. Haiku and Luna numbers are not affected in any way we could detect. A DeepSeek rerun with the network cut for agent commands is the clean fix and is not yet done.
 
 ## Limits
 

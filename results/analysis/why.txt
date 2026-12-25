@@ -1,0 +1,26 @@
+n agent runs: 5971
+
+== patch vs gold patch, by model and outcome (share of runs)
+model        ok     n same files   superset     subset    overlap   disjoint      empty  jaccard  size×gold
+claude-haiku N   1125      36.9%       2.9%      36.0%       3.0%      14.6%       6.6%    0.11    0.50
+claude-haiku Y   2127      69.3%       6.9%      18.7%       0.7%       4.4%       0.0%    0.32    0.83
+deepseek-v4. N    234      18.8%       7.7%      21.8%       6.8%       5.1%      39.7%    0.08    0.29
+deepseek-v4. Y    857      68.3%      10.6%      16.9%       2.3%       1.9%       0.0%    0.51    1.00
+gpt-6-luna   N    542      34.7%       9.6%      30.3%       6.5%      18.3%       0.7%    0.08    0.62
+gpt-6-luna   Y   1086      67.6%       7.3%      18.5%       2.7%       4.0%       0.0%    0.29    0.88
+
+== verification behavior by outcome
+model        ok     n tests_after_edit  #tests #python_scripts claims_pass  turns
+claude-haiku N   1125            61.2%     3.5             2.2       87.5%   12.1
+claude-haiku Y   2127            47.0%     3.0             1.2       92.1%    8.6
+deepseek-v4. N    234            62.4%     3.8             5.8       24.4%   36.9
+deepseek-v4. Y    857            95.7%     4.4             4.3       61.5%   23.6
+gpt-6-luna   N    542            99.6%     3.3             3.4       97.4%   25.3
+gpt-6-luna   Y   1086            99.8%     3.1             2.7       97.6%   17.7
+
+== resolve rate conditioned on running tests after the first edit (arms A, A4 only)
+claude-haiku tests_after_edit=True  n= 328 resolved=60.1%
+claude-haiku tests_after_edit=False n= 264 resolved=72.3%
+deepseek-v4. tests_after_edit=True  n= 182 resolved=82.4%
+deepseek-v4. tests_after_edit=False n=  17 resolved=35.3%
+gpt-6-luna   tests_after_edit=True  n= 296 resolved=66.2%
